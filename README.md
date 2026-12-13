@@ -121,3 +121,20 @@ Before you submit your solution, you need to save your progress with git.
 4. When you are ready to submit, click the ***Load Lab: Object Oriented Programming (OOP)- Part 2- Cash Register*** button in Canvas to launch CodeGrade.
   * Click on + Create Submission. Connect your repository for this lab.
   * For additional information on submitting assignments in CodeGrade: [Getting Started in Canvas](https://help.codegrade.com/for-students/getting-started/getting-started-in-canvas).
+
+## Cash Register
+
+A Python model of a cash register.
+
+- **Attributes:** `discount` (0–100, defaults to 0), `total`, `items`, `previous_transactions`
+- `add_item(item, price, quantity)` adds to the total and records the transaction.
+- `apply_discount()` takes the discount percentage off the total.
+- `void_last_transaction()` removes the last transaction and updates the total and items.
+
+### Running the Tests
+pipenv install
+pipenv shell
+pytest
+
+### Screenshot
+![Passing tests 2](images/tests-passing-2.png)
